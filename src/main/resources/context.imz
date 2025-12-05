@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="TT-XAdES"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-Id-tbsObject" URI="#tbsObject"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>Ot+HJdJufh3YasscGMxIHZF5a5RUIz1FyWib/vG8fPg=</ds:DigestValue></ds:Reference><ds:Reference Id="Reference-Id-SignedProperties" Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>aNdPFAIPqU/Hri39UEM3no6PO06vKCQsktmj0W2b6O4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue_ec7668c5-269f-44f2-ba7d-6baeebe2bf84">YWYJIjYyEMKlC0Lpj+cTktz3WqmeTsZRL6O01IYah9kQusnrWaMbuyw4w4b52n+zw0WvoEWximoQ
+zUKjEaiTBHWLsx33UzOCwOfFAD+CmDnzq5ePOCOw77iSnV01JTMzgD2jMrX4Sylekj5dCLmMQIrR
+76+IlW+JRY4EVSLdJowvz2nl87n1/qI5v7R5VC3pzWiPBeiwOS0lKb6g6Wcvfm02CokqvJ3jIQrI
+Si+zLHOSgU4QkWH/lDR0jB8ICNT9aFYqE8T1HNNVYkG2zRVtb/5cAj2pPckyW9FTtg2tHE0N5Q1+
+0JOCcghGA9gGOIwPdruTE6nWNjG867tf3Vwr2g==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIGTDCCBdKgAwIBAgILAy0oZ8njCcEZ+PAwCgYIKoZIzj0EAwMwge0xCzAJBgNVBAYTAlRSMQ8w
+DQYDVQQHDAZBbmthcmExPDA6BgNVBAsMM0RheWFuYWs6IFQuQy4gNTA3MCBzYXnEsWzEsSBFbGVr
+dHJvbmlrIMSwbXphIEthbnVudTFNMEsGA1UECgxEVMOcUktUUlVTVCBCaWxnaSDEsGxldGnFn2lt
+IHZlIEJpbGnFn2ltIEfDvHZlbmxpxJ9pIEhpem1ldGxlcmkgQS7Fni4xQDA+BgNVBAMMN1TDnFJL
+VFJVU1QgTml0ZWxpa2xpIEVsZWt0cm9uaWsgU2VydGlmaWthIEhpem1ldGxlcmkgSDcwHhcNMjQw
+NTIwMTI0MDM4WhcNMjcwNTIwMTI0MDM4WjCBrjEUMBIGA1UEBRMLMTE2NTYwNzU1NDAxCzAJBgNV
+BAYTAlRSMQ8wDQYDVQQHDAZBTktBUkExWDBWBgNVBAoMT1TDnFJLVFJVU1QgQsSwTEfEsCDEsExF
+VMSwxZ7EsE0gVkUgQsSwTMSwxZ7EsE0gR8OcVkVOTMSwxJ7EsCBIxLBaTUVUTEVSxLAgQS7Fni4x
+HjAcBgNVBAMMFVlBU8SwTiBFTkfEsE4gQUxCQUtJUjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCC
+AQoCggEBAIaEKww3fyyZW3NPfYi4Hzm9ENCihIm7JvUb4DUtA5viG5YqGtAH/HUfG/RyA+LxbTbn
+3G2l2VS+o0IgDtq/osqvwvEwQElZEjhiJmIEkkxOt8ktdO6gtIqmvzyVst0cwaxKZe1fGZwP8VVt
+/PhjhH+cLnC/JDIGVUFC0fRtF2DdWtPtoOwEhHdbv7jTCRnN5aRgUY90LUT23CLX+rH8OuspDVtd
+T9xth5wzNy7TuGHq/q+CZNAc306ew5c68U12VVQyU0nADUsvmhs8BfKLorOgmcBkHIfr6oHuQw5s
+XnZdCgBmTPzuyZ1WDjeFt3gKr+vZ/n3sdtv2VZD3OeBFUQ0CAwEAAaOCAskwggLFMB8GA1UdIwQY
+MBaAFAzCXR876I8trUEeET1Sv6G+xMsLMB0GA1UdDgQWBBSzzWp1kF9zjjkxVI9M+MehS5AgZTAO
+BgNVHQ8BAf8EBAMCBsAwggETBgNVHSAEggEKMIIBBjCCAQIGCWCGGAMAAwEBATCB9DArBggrBgEF
+BQcCARYfaHR0cDovL3d3dy50dXJrdHJ1c3QuY29tLnRyL3N1ZTCBxAYIKwYBBQUHAgIwgbcegbQA
+QgB1ACAAcwBlAHIAdABpAGYAaQBrAGEALAAgADUAMAA3ADAAIABzAGEAeQExAGwBMQAgAEUAbABl
+AGsAdAByAG8AbgBpAGsAIAEwAG0AegBhACAASwBhAG4AdQBuAHUAbgBhACAAZwD2AHIAZQAgAG4A
+aQB0AGUAbABpAGsAbABpACAAZQBsAGUAawB0AHIAbwBuAGkAawAgAHMAZQByAHQAaQBmAGkAawBh
+AGQBMQByAC4wCQYDVR0TBAIwADBPBgNVHR8ESDBGMESgQqBAhj5odHRwOi8vd3d3LnR1cmt0cnVz
+dC5jb20udHIvc2lsL1RVUktUUlVTVF9OaXRlbGlrbGlfU0lMX2g3LmNybDAnBggrBgEFBQcBAwQb
+MBkwDQYLYIYYAT0AAadOAQEwCAYGBACORgEBMIGrBggrBgEFBQcBAQSBnjCBmzBvBggrBgEFBQcw
+AoZjaHR0cDovL3d3dy50dXJrdHJ1c3QuY29tLnRyL3NlcnRpZmlrYWxhci9UVVJLVFJVU1RfTml0
+ZWxpa2xpX0VsZWt0cm9uaWtfU2VydGlmaWthX0hpem1ldGxlcmlfaDcuY3J0MCgGCCsGAQUFBzAB
+hhxodHRwOi8vb2NzcC50dXJrdHJ1c3QuY29tLnRyMCkGA1UdEQQiMCCBHnlhc2luLmFsYmFraXJA
+dHVya3RydXN0LmNvbS50cjAKBggqhkjOPQQDAwNoADBlAjBAryVNR4c6sZgTVXmestjpSABrJydc
+N3rlh0m2PSNGh3hAsjzaB87LjRyiQ8eJMhICMQDYrTxCe/qluOptqO19sqcOfO5wHx3LZy17eF6n
+Nrt8Pu/Bfcgx221OKg3a0lMu2I8=</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object Id="QualifyingInfos"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#TT-XAdES"><xades:SignedProperties Id="SignedProperties"><xades:SignedSignatureProperties><xades:SigningTime>2025-11-21T11:10:02.911Z</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>Tqxqi9oULCYl1pb9ADTF2sKa8ZN0i9NKCUZ2l/dO13Y=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=TÜRKTRUST Nitelikli Elektronik Sertifika Hizmetleri H7,O=TÜRKTRUST Bilgi İletişim ve Bilişim Güvenliği Hizmetleri A.Ş.,OU=Dayanak: T.C. 5070 sayılı Elektronik İmza Kanunu,L=Ankara,C=TR</ds:X509IssuerName><ds:X509SerialNumber>3840029299094257200134384</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object><ds:Object Id="tbsObject" Encoding="http://www.w3.org/2000/09/xmldsig#base64">PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPENvbnRleHQgcGF0aD0iL3JlZGlzV2l0aFNwcmluZ0Jvb3QiLz4K</ds:Object></ds:Signature>

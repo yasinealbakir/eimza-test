@@ -1,0 +1,17 @@
+4.3.2 EAL4+ Sertifikasyon Süreci ve Değerlendirme Kapsamı
+
+Araştırmada kullanılan e-imzalama kartı, EAL4+ düzeyinde Common Criteria (ISO/IEC 15408) sertifikasına sahip güvenli bir donanım çipi üzerinde çalışmaktadır. Bu sertifikasyon, kartın hem donanım çipi (Infineon) hem de işletim sistemi katmanı (COS) için bağımsız laboratuvarlar tarafından gerçekleştirilen çok aşamalı test süreçlerini ifade eder. Common Criteria değerlendirmeleri, yalnızca ürünün güvenlik özelliklerini değil; aynı zamanda geliştirme, üretim ve yaşam döngüsü yönetimi süreçlerini de inceler.
+
+EAL4+ seviyesindeki değerlendirmelerde tipik olarak aşağıdaki test ve analiz sınıfları yer alır:
+
+ADV (Development): Ürünün tasarımı, mimarisi, kaynak kodu ve güvenlik hedeflerinin (Security Target) incelenmesi.
+
+ALC (Lifecycle Support): Üretim, dağıtım, güncelleme ve versiyon kontrol süreçlerinin güvenliği.
+
+ATE (Testing): Bağımsız test laboratuvarı tarafından fonksiyonel testlerin ve penetrasyon testlerinin yürütülmesi.
+
+AVA (Vulnerability Analysis): Zafiyet analizi, hata enjeksiyonu, yan kanal (side-channel) direnci ve hata tolerans testleri.
+
+Bu sınıfların her biri, üreticinin beyan ettiği güvenlik hedeflerinin (örneğin PIN koruması, anahtar saklama bütünlüğü, fiziksel müdahaleye karşı direnç) doğrulanmasını amaçlar. Elde edilen sonuçlar, EAL4+ seviyesinde “Methodically Designed, Tested and Reviewed” ifadesiyle özetlenir; bu, ürünün tasarım ve test süreçlerinin metodolojik olarak yürütüldüğünü gösterir.
+
+Bu çalışmanın kapsamı donanım laboratuvarı testlerini içermemekle birlikte, kullanılan kartın bu seviyede sertifikalandırılmış olması, gerçekleştirilen yazılım düzeyindeki PIN, OCSP, TSA ve CPS testlerinin EAL4+ güvenlik garantisi altındaki bir platformda yürütüldüğünü gösterir. Dolayısıyla yapılan uygulamalı testler, hem BTK Tebliği’nde belirtilen minimum güvenlik seviyeleriyle (Madde 8, EAL4+ veya FIPS 140-2 Seviye 3) hem de TÜRKTRUST Sertifika Uygulama Esasları (SUE) dokümanında yer alan güvenli imzalama oluşturma aracı tanımıyla doğrudan uyumludur. Bu yaklaşım, çalışmadaki doğrulama faaliyetlerinin yalnızca fonksiyonel değil, aynı zamanda sertifikalı güvenlik temeli üzerinde gerçekleştirildiğini göstermektedir.
